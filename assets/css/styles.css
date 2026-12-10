@@ -736,6 +736,7 @@ a {
 .works-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
+  align-items: start;
   gap: 14px;
 }
 
@@ -763,6 +764,21 @@ a {
   width: 100%;
   aspect-ratio: 832 / 464;
   background: #08060c;
+}
+
+.work-media.is-portrait {
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.work-media.is-portrait video {
+  width: auto;
+  height: auto;
+  aspect-ratio: auto;
+  max-width: 100%;
+  max-height: 520px;
+  border-radius: 14px;
 }
 
 .work-meta {

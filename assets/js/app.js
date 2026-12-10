@@ -143,6 +143,7 @@
       card.style.setProperty("--d", index * 80 + "ms");
 
       var media = el("div", "work-media");
+      if (work.portrait) media.classList.add("is-portrait");
       var video = document.createElement("video");
       video.controls = true;
       video.preload = "metadata";

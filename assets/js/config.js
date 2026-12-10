@@ -60,6 +60,14 @@ window.SITE = {
       type: "video/mp4",
       title: "مقطع من أعمالي",
       caption: "تعليق صوتي وتنشيط فعاليات"
+    },
+    {
+      src: "assets/img/video-2.mp4",
+      poster: "assets/img/video-2-poster.jpg",
+      type: "video/mp4",
+      title: "مقطع 2",
+      caption: "من أعمالي",
+      portrait: true
     }
   ],
 

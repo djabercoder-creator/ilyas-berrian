@@ -14,6 +14,8 @@ assets/js/app.js        التشغيل
 assets/img/favicon.svg  أيقونة الموقع
 assets/img/video-1.mp4          مقطع فيديو
 assets/img/video-1-poster.jpg   صورة غلاف الفيديو
+assets/img/video-2.mp4          مقطع فيديو عمودي
+assets/img/video-2-poster.jpg   صورة غلاف الفيديو العمودي
 ```
 
 ## التعديل
@@ -24,7 +26,7 @@ assets/img/video-1-poster.jpg   صورة غلاف الفيديو
 - **الهاتف:** `contact.phone` و`contact.phoneDisplay`.
 - **فيسبوك:** `socials`.
 - **الخدمات:** `services` (أيقونة + عنوان + وصف).
-- **الأعمال/الفيديوهات:** `works` (ملف الفيديو + صورة الغلاف + العنوان والوصف). أضف عنصرًا جديدًا لكل مقطع.
+- **الأعمال/الفيديوهات:** `works` (ملف الفيديو + صورة الغلاف + العنوان والوصف). أضف عنصرًا جديدًا لكل مقطع، واستخدم `portrait: true` للمقاطع العمودية.
 - **الأرقام المختصرة:** `highlights`.
 - **النصوص:** `labels`.
 
