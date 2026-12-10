@@ -75,6 +75,9 @@
 
     $$("[data-services-kicker]").forEach(function (n) { n.textContent = CFG.labels.servicesKicker; });
     $$("[data-services-title]").forEach(function (n) { n.textContent = CFG.labels.servicesTitle; });
+    $$("[data-works-kicker]").forEach(function (n) { n.textContent = CFG.labels.worksKicker; });
+    $$("[data-works-title]").forEach(function (n) { n.textContent = CFG.labels.worksTitle; });
+    $$("[data-works-text]").forEach(function (n) { n.textContent = CFG.labels.worksText; });
     $$("[data-about-kicker]").forEach(function (n) { n.textContent = CFG.labels.aboutKicker; });
     $$("[data-about-title]").forEach(function (n) { n.textContent = CFG.labels.aboutTitle; });
     $$("[data-contact-kicker]").forEach(function (n) { n.textContent = CFG.labels.contactKicker; });
@@ -122,6 +125,49 @@
     });
   }
 
+  /* ------------------------------------------------------------------ WORKS */
+  function renderWorks() {
+    var host = $("[data-works]");
+    if (!host) return;
+    host.textContent = "";
+
+    var works = CFG.works || [];
+    if (!works.length) {
+      var section = host.closest("#works");
+      if (section) section.hidden = true;
+      return;
+    }
+
+    works.forEach(function (work, index) {
+      var card = el("article", "work-card reveal");
+      card.style.setProperty("--d", index * 80 + "ms");
+
+      var media = el("div", "work-media");
+      var video = document.createElement("video");
+      video.controls = true;
+      video.preload = "metadata";
+      video.playsInline = true;
+      video.setAttribute("playsinline", "");
+      if (work.poster) video.poster = work.poster;
+      video.setAttribute("aria-label", work.title + (work.caption ? " — " + work.caption : ""));
+
+      var source = document.createElement("source");
+      source.src = work.src;
+      source.type = work.type || "video/mp4";
+      video.appendChild(source);
+      video.appendChild(document.createTextNode("متصفحك لا يدعم تشغيل الفيديو."));
+      media.appendChild(video);
+
+      var meta = el("div", "work-meta");
+      if (work.title) meta.appendChild(el("h3", null, work.title));
+      if (work.caption) meta.appendChild(el("p", null, work.caption));
+
+      card.appendChild(media);
+      card.appendChild(meta);
+      host.appendChild(card);
+    });
+  }
+
   /* ------------------------------------------------------------------ REVEAL */
   function observeReveals() {
     if (!("IntersectionObserver" in window) || reduceMotion) {
@@ -156,6 +202,7 @@
     applyStatic();
     renderHighlights();
     renderServices();
+    renderWorks();
     observeReveals();
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });

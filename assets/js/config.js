@@ -53,12 +53,25 @@ window.SITE = {
     { value: "02", label: "خدمتان أساسيتان" }
   ],
 
+  works: [
+    {
+      src: "assets/img/video-1.mp4",
+      poster: "assets/img/video-1-poster.jpg",
+      type: "video/mp4",
+      title: "مقطع من أعمالي",
+      caption: "تعليق صوتي وتنشيط فعاليات"
+    }
+  ],
+
   labels: {
     call: "اتصل الآن",
     contact: "تواصل معي",
     facebook: "فيسبوك",
     servicesKicker: "ماذا أقدّم",
     servicesTitle: "الخدمات",
+    worksKicker: "مقاطع مختارة",
+    worksTitle: "أعمالي",
+    worksText: "مقاطع من أعمال التعليق الصوتي وتنشيط الفعاليات.",
     aboutKicker: "من أنا",
     aboutTitle: "نبذة مختصرة",
     contactKicker: "لنبدأ العمل معًا",
