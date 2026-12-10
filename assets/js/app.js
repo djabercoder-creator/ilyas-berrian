@@ -52,6 +52,9 @@
 
     $$("[data-brand-name]").forEach(function (node) { node.textContent = CFG.brand.name; });
     $$("[data-name]").forEach(function (node) { node.textContent = CFG.brand.name; });
+    if (CFG.brand.photo) {
+      $$("[data-photo]").forEach(function (img) { img.src = CFG.brand.photo; });
+    }
     $$("[data-role]").forEach(function (node) { node.textContent = CFG.brand.role; });
     $$("[data-tagline]").forEach(function (node) { node.textContent = CFG.brand.tagline; });
     $$("[data-intro]").forEach(function (node) { node.textContent = CFG.brand.intro; });

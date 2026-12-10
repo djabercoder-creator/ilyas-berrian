@@ -12,6 +12,7 @@ assets/css/styles.css   التصميم
 assets/js/config.js     ← كل المحتوى القابل للتعديل
 assets/js/app.js        التشغيل
 assets/img/favicon.svg  أيقونة الموقع
+assets/img/profile.jpg  الصورة الشخصية
 assets/img/video-1.mp4          مقطع فيديو
 assets/img/video-1-poster.jpg   صورة غلاف الفيديو
 assets/img/video-2.mp4          مقطع فيديو عمودي
